@@ -1,41 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad para aprender CSS Grid e integrar imágenes, vídeo y audio accesibles en HTML.">
+    <title>Galería multimedia responsive con CSS Grid</title>
     <link rel="stylesheet" href="style.css">
-    <title>Recursos Multimedia de Enclave Turístico</title>
 </head>
 <body>
-    <div class="container">
-<header>
-        <div class="logo">
-            <img src="multimedia/escorpion.svg" alt="Enclaves Singulares Logo" width="100px">
-        </div>
+    <header class="site-header">
+        <a class="logo" href="#contenido" aria-label="Ir al contenido principal">
+            <img src="multimedia/logo-enclaves.svg" alt="" width="100" height="100">
+        </a>
         <div class="header-text">
             <h1>Enclaves Singulares</h1>
             <p>Descubre los mejores lugares para disfrutar de tu tiempo de ocio</p>
         </div>
     </header>
 
-    <div class="grid-container">
-        <div class="resource">
-            <img src="multimedia/bridge-53769_1280.jpg" alt="Puente en Jardin">
-            <h3>Puente sobre jardín</h3>
-            <p>Un señorial puente cruzando un arrollo</p>
-        </div>
-        <div class="resource">
-            <video src="multimedia/butterfly_-_12060 (540p).mp4" controls></video>
-            <h3>Fauna singular</h3>
-            <p>Podemos encontrar numerosas especies en nuestro trayecto</p>
-        </div>
-        <div class="resource">
-            <img src="multimedia/garden-2040714_1280.jpg" alt="Montañas Verdes">
-            <h3>Jardines espectaculares</h3>
-            <p>Los jardines del siglo xVIII son un recuerdo de Versalles</p>
-        </div>
-        <!-- Agregar más recursos multimedia según sea necesario -->
-    </div><!-- Fin del grid container-->
-        </div>      <!-- Fin del container en general-->
+    <main id="contenido" class="container">
+        <section class="gallery" aria-labelledby="galeria-titulo">
+            <h2 id="galeria-titulo">Recursos multimedia del enclave</h2>
+
+            <div class="grid-container">
+                <article class="resource">
+                    <figure>
+                        <img
+                            src="multimedia/puente-arroyo.jpg"
+                            alt="Puente sobre un arroyo en un jardín"
+                            width="1280"
+                            height="874"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <figcaption>
+                            <h3>Puente sobre jardín</h3>
+                            <p>Un señorial puente cruzando un arroyo.</p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="resource">
+                    <figure>
+                        <video controls preload="metadata">
+                            <source src="multimedia/mariposa.mp4" type="video/mp4">
+                            Tu navegador no puede reproducir este vídeo.
+                            <a href="multimedia/mariposa.mp4">Descargar el vídeo</a>.
+                        </video>
+                        <figcaption>
+                            <h3>Fauna singular</h3>
+                            <p>Podemos encontrar numerosas especies en nuestro trayecto.</p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="resource">
+                    <figure>
+                        <audio controls preload="metadata">
+                            <source src="multimedia/true-evil.mp3" type="audio/mpeg">
+                            Tu navegador no puede reproducir este audio.
+                            <a href="multimedia/true-evil.mp3">Descargar el audio</a>.
+                        </audio>
+                        <figcaption>
+                            <h3>Recurso de audio</h3>
+                            <p>Escucha el recurso multimedia incluido.</p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="resource">
+                    <figure>
+                        <img
+                            src="multimedia/jardin-versalles.jpg"
+                            alt="Jardín con vegetación y caminos"
+                            width="1280"
+                            height="662"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <figcaption>
+                            <h3>Jardines espectaculares</h3>
+                            <p>Los jardines del siglo XVIII son un recuerdo de Versalles.</p>
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
